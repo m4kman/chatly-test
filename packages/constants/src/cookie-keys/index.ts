@@ -1,0 +1,17 @@
+export const COOKIE_KEYS = {
+  USER: 'user',
+  TOKEN: 'token',
+  UTM_CAMPAIGN: 'utm_campaign',
+  REFRESH_TOKEN: 'refreshToken',
+  TOKEN_EXPIRES_IN: 'tokenExpiresIn',
+  LANDING_SOURCE: 'landing_source',
+  RM_STORE_GATEWAY: 'rmStoreGateway',
+  UTM_MODEL: 'utm_model',
+  UTM_MODEL_EXPIRY: 'utm_model_expiry',
+  UTM_PLAN: 'utm_plan',
+  IS_PASSWORD: 'is_password',
+  IMPERSONATE_USER_TOKEN: 'impersonateUserToken',
+  UTM_COUPON: 'utm_coupon',
+  COUNTRY_CODE: 'country_code',
+  PRODUCT: 'product',
+} as const;

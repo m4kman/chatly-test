@@ -1,0 +1,27 @@
+import type { SessionState } from './docs-chat-context.types';
+
+export const createInitialSessionState = (): SessionState => ({
+  zoomUsed: [],
+  fontUsed: [],
+  fontSize: [],
+  boldUsed: false,
+  italicUsed: false,
+  underlineUsed: false,
+  strikethroughUsed: false,
+  paragraphAlignment: [],
+  listUsed: [],
+  increaseIndent: false,
+  decreaseIndent: false,
+  lineHeight: 1.5,
+  margin: [0, 0, 0, 0],
+  hyperlinkUsed: false,
+  imageUploadUsed: false,
+  tableInsert: false,
+  tableSize: [],
+  quickActions: [],
+  tableOptions: [],
+  tableOptionsUsed: false,
+  aiDocsGenerationsCount: 0,
+  tokensConsumed: 0,
+  initialTokens: 0,
+});

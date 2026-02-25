@@ -1,0 +1,42 @@
+name: Vercel Preview Deployment
+
+env:
+  VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+  VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+  VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+  GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+on:
+  pull_request:
+    branches-ignore:
+      - master
+      - staging
+
+jobs:
+  Deploy-Preview:
+    runs-on: ubuntu-latest-8core
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22.18.0'
+          cache: 'pnpm'
+      - name: Install dependencies
+        run: pnpm install
+      - name: Install Vercel CLI
+        run: pnpm add --global vercel@50.17.1
+      - name: Link Vercel Project
+        run: pnpm vercel:link
+      - name: Pull Vercel Environment Information
+        run: pnpm vercel:envs
+      - name: Build Project Artifacts
+        run: pnpm vercel:build
+      - name: Deploy Project Artifacts to Vercel
+        run: pnpm vercel:deploy 2>&1 | tee deploy-output.txt
+      - name: Comment PR with Preview URL
+        run: |
+          URL=$(grep -oE 'https://chatly-[^ ]+\.animagine\.ai' deploy-output.txt | head -1)
+          echo "Vercel preview URL: $URL"
+          gh pr comment ${{ github.event.pull_request.number }} --body "Vercel preview URL: $URL"

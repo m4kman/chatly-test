@@ -1,0 +1,16 @@
+export const ORGANIZATION_SOCKET_EVENTS = {
+  CREDIT_CONSUMED: 'credit.consumed',
+  CREDIT_REVERTED: 'credit.reverted',
+  ORG_UPDATED: 'org.updated',
+  ORG_DELETED: 'org.deleted',
+  ORG_USER_ADDED: 'org_user.added',
+  ORG_USER_UPDATED: 'org_user.updated',
+  ORG_USER_REMOVED: 'org_user.removed',
+  ORG_USER_INVITATION_ACCEPTED: 'org_user.invitation_accepted',
+  ORG_USER_INVITATION_DELETED: 'org_user.invitation_deleted',
+  ORG_USER_INVITATION_SENT: 'org_user.invited',
+  ORG_USER_JOIN_REQUEST_ACCEPTED: 'org_user.join_request_accepted',
+  ORG_USER_JOIN_REQUEST_CANCELLED: 'org_user.join_request_cancelled',
+  ORG_USER_JOIN_REQUEST_PENDING: 'org_user.join_request_pending',
+  ORG_USER_JOIN_REQUEST_REJECTED: 'org_user.join_request_rejected',
+} as const;

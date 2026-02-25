@@ -1,0 +1,18 @@
+export const STRAPI_API_PATH = {
+  CLUSTER_PAGES: '/api/custom-cluster-page',
+  AI_CHAT_PAGE: '/api/ai-chat-page',
+  WEBHOOK: '/api/webhooks/strapi',
+  BLOGS: '/api/blogs',
+  INITIAL_BLOGS_DATA: '/api/initial-blogs-data',
+  FEED: '/api/feeds',
+  INITIAL_NEWS_DATA: '/api/initial-news-data',
+  NEWS: '/api/news',
+  ALL_BLOG_SLUGS: '/api/all-blog-slugs',
+  ALL_NEWS_SLUGS: '/api/all-news-slugs',
+  ALL_MODELS_SLUGS: '/api/all-models-slugs',
+  AI_CHAT_SLUGS: '/api/ai-chat-template-slugs',
+  AI_TOOLS_SLUGS: '/api/ai-tools-template-slugs',
+  DEFAULT_TEMPLATES: '/api/default-templates',
+  MINI_APP_CATEGORIES: '/api/mini-app-categories',
+  MINI_APPS: '/api/mini-apps',
+} as const;

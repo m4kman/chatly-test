@@ -1,0 +1,15 @@
+export const ORGANIZATION_QUERY_KEYS = {
+  ORGS_BASE_TAG: 'orgs',
+  INVITATIONS: 'invitations',
+  INVITATION_DETAILS: 'invitation-details',
+  INVITATION_TOKEN: 'invitation-token',
+  ORGANIZATION_DETAILS: 'organization-details',
+  ORGANIZATION_JOIN_REQUESTS: 'organization-join-requests',
+  ORGANIZATIONS: 'organizations',
+  ORGANIZATION_ASSETS: 'organization-assets',
+  ORGANIZATION_USERS: 'organization-users',
+  PINNED_ORGANIZATION_ASSETS: 'pinned-organization-assets',
+  FEATURED_ORGANIZATION_ASSETS: 'featured-organization-assets',
+  RECOMMENDED_ORGANIZATIONS: 'recommended-organizations',
+  USER_JOIN_REQUESTS: 'user-join-requests',
+};

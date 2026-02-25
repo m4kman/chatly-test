@@ -1,0 +1,13 @@
+{
+  "name": "@repo/types",
+  "type": "module",
+  "version": "0.0.0",
+  "private": true,
+  "exports": {
+    "./*": "./src/*/index.ts"
+  },
+  "dependencies": {
+    "@repo/ts-config": "workspace:*",
+    "@repo/constants": "workspace:*"
+  }
+}

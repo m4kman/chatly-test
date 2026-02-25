@@ -1,0 +1,37 @@
+{
+  "name": "@repo/libs",
+  "type": "module",
+  "version": "0.0.0",
+  "private": true,
+  "exports": {
+    "./cdn-client": "./src/cdn-client/index.ts",
+    "./http-client": "./src/http-client/index.ts",
+    "./http-client/*": "./src/http-client/*.ts",
+    "./api-clients/*": "./src/api-clients/*/index.ts",
+    "./web-analytics/*": "./src/web-analytics/*.ts"
+  },
+  "scripts": {
+    "lint": "eslint . --ext .ts,.tsx",
+    "lint:fix": "eslint . --ext .ts,.tsx --fix",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@repo/constants": "workspace:*",
+    "@repo/env": "workspace:*",
+    "@repo/ts-config": "workspace:*",
+    "@repo/types": "workspace:*",
+    "@repo/utils": "workspace:*",
+    "js-cookie": "3.0.5",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-gtm-module": "2.0.11",
+    "tailwind-merge": "3.4.0",
+    "tailwindcss": "4.1.18",
+    "uuid": "13.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0"
+  }
+}

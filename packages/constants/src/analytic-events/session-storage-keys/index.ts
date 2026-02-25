@@ -1,0 +1,33 @@
+export const SUBSCRIPTION_SESSION_STORAGE_KEYS = {
+  TRIGGER: 'subscription-trigger',
+  POPUP_NAME: 'subscription-popup-name',
+  HAS_INITIATED_CHECKOUT: 'subscription-has-initiated-checkout',
+  HAS_INITIATED_TOPUP_CHECKOUT: 'topup-has-initiated-checkout',
+  TOPUP_CREDITS_TOKENS: 'topup-credits-tokens',
+} as const;
+
+export const ANALYTICS_SESSION_STORAGE_KEYS = {
+  AUTH_TRIGGER: 'auth-trigger',
+  GENERATION_PRESET: 'generation-preset',
+  SIGNUP_CHANNEL: 'signup-channel',
+  POPUP_TRIGGER: 'popup-trigger',
+  POPUP_NAME: 'popup-name',
+  SEARCH_ENGINE_PRESET: 'search-engine-preset',
+  IS_FOLLOW_UP_QUERY: 'is-follow-up-query',
+  IMAGE_GENERATION_PRESET_USED: 'image-generation-preset-used',
+  IMAGE_GENERATION_INSPIRATION_USED: 'image-generation-inspiration-used',
+  IMAGE_GENERATION_INTENT_MODEL: 'image-generation-intent-model',
+  IMAGE_GENERATION_INTENT_PROMPT: 'image-generation-intent-prompt',
+  SE_GENERATION_CTA_SOURCE: 'se-generation-cta-source',
+  FIRST_PAGE_VIEW: 'first-page-view',
+  SIGN_UP_CTA: 'sign-up-cta',
+  SLUG: 'slug',
+  ATC_CTA_SOURCE: 'atc-cta-source',
+  INTEN_CLASSIFICATION_STATUS: 'intent-classification-status',
+  FAL_API_GENERATION_STATUS: 'fal-api-generation-status',
+  PROMPT_ENHANCED_STATUS: 'prompt-enhanced-status',
+  IMAGE_GENERATION_ERROR: 'image-generation-error',
+  MODEL_NAME: 'model-name',
+  AI_DOCS_INSPIRATION_USED: 'ai-docs-inspiration-used',
+  AI_DOCS_TEMPLATE_NAME: 'ai-docs-template-name',
+} as const;

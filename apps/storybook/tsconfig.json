@@ -1,0 +1,5 @@
+{
+  "extends": "@repo/ts-config/storybook.json",
+  "include": [".storybook/**/*"],
+  "exclude": ["node_modules"]
+}

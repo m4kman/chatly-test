@@ -1,0 +1,2 @@
+export const FEATURE_DURATION_MS = 5000;
+export const PROGRESS_UPDATE_INTERVAL_MS = 50;

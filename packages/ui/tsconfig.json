@@ -1,0 +1,13 @@
+{
+  "extends": "@repo/ts-config/react-library.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "module": "preserve",
+    "moduleResolution": "Bundler",
+    "paths": {
+      "@repo/ui/*": ["./src/*"]
+    }
+  },
+  "include": ["."],
+  "exclude": ["node_modules", "dist", "postcss.config.js"]
+}

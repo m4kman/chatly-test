@@ -1,0 +1,119 @@
+{
+  "$schema": "https://turborepo.dev/schema.json",
+  "ui": "tui",
+  "tasks": {
+    "build": {
+      "dependsOn": [
+        "^build"
+      ],
+      "inputs": [
+        "$TURBO_DEFAULT$",
+        ".env*"
+      ],
+      "outputs": [
+        ".next/**",
+        "!.next/cache/**"
+      ]
+    },
+    "vercel:link": {
+      "cache": false
+    },
+    "vercel:envs": {
+      "cache": false
+    },
+    "vercel:build": {
+      "env": [
+        "NODE_OPTIONS"
+      ],
+      "dependsOn": [
+        "^vercel:build"
+      ],
+      "inputs": [
+        "$TURBO_DEFAULT$",
+        ".vercel/repo.json"
+      ],
+      "outputs": [
+        ".next/**",
+        "!.next/cache/**",
+      ],
+    },
+    "vercel:deploy": {
+      "cache": false,
+      "dependsOn": [
+        "^vercel:deploy"
+      ]
+    },
+    "vercel:build:staging": {
+      "env": [
+        "NODE_OPTIONS"
+      ],
+      "dependsOn": [
+        "^vercel:build:staging"
+      ],
+      "inputs": [
+        "$TURBO_DEFAULT$",
+        ".vercel/repo.json"
+      ]
+    },
+    "vercel:build:prod": {
+      "env": [
+        "NODE_OPTIONS"
+      ],
+      "dependsOn": [
+        "^vercel:build:prod"
+      ],
+      "inputs": [
+        "$TURBO_DEFAULT$",
+        ".vercel/repo.json"
+      ]
+    },
+    "lint": {
+      "dependsOn": [
+        "^lint"
+      ],
+      "inputs": [
+        "$TURBO_DEFAULT$",
+        "**/*.{js,jsx,ts,tsx}"
+      ],
+      "outputs": []
+    },
+    "lint:fix": {
+      "dependsOn": [
+        "^lint:fix"
+      ],
+      "inputs": [
+        "$TURBO_DEFAULT$",
+        "**/*.{js,jsx,ts,tsx}"
+      ],
+      "outputs": []
+    },
+    "lint:quiet": {
+      "dependsOn": [
+        "^lint:quiet"
+      ],
+      "inputs": [
+        "$TURBO_DEFAULT$",
+        "**/*.{js,jsx,ts,tsx}"
+      ],
+      "outputs": []
+    },
+    "check-types": {
+      "dependsOn": [
+        "^check-types"
+      ],
+      "inputs": [
+        "$TURBO_DEFAULT$",
+        "**/*.{js,jsx,ts,tsx}"
+      ],
+      "outputs": []
+    },
+    "dev": {
+      "cache": false,
+      "persistent": true
+    },
+    "start": {
+      "cache": false,
+      "persistent": true
+    }
+  }
+}

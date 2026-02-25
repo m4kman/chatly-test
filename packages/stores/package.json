@@ -1,0 +1,33 @@
+{
+  "name": "@repo/stores",
+  "type": "module",
+  "version": "0.0.0",
+  "private": true,
+  "exports": {
+    "./banner-store": "./src/banner-store/index.ts",
+    "./captcha-store": "./src/captcha-store/index.ts",
+    "./dialog-store": "./src/dialog-store/index.ts",
+    "./file-upload-store": "./src/file-upload-store/index.ts",
+    "./remote-config-store": "./src/remote-config-store/index.tsx",
+    "./subscription-store": "./src/subscription-store/index.tsx",
+    "./tooltip-store": "./src/tooltip-store/index.ts"
+  },
+  "scripts": {
+    "lint": "eslint . --ext .ts,.tsx",
+    "lint:fix": "eslint . --ext .ts,.tsx --fix",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "dependencies": {
+    "@repo/constants": "workspace:*",
+    "@repo/ts-config": "workspace:*",
+    "@repo/types": "workspace:*",
+    "@repo/utils": "workspace:*",
+    "zustand": "^5.0.10"
+  }
+}

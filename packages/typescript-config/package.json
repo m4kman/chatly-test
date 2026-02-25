@@ -1,0 +1,11 @@
+{
+  "name": "@repo/ts-config",
+  "version": "0.0.0",
+  "private": true,
+  "exports": {
+    "./base.json": "./base.json",
+    "./next.json": "./next.json",
+    "./react-library.json": "./react-library.json",
+    "./storybook.json": "./storybook.json"
+  }
+}

@@ -1,0 +1,26 @@
+/* Churnkey modal */
+#ck-app div {
+  @apply pointer-events-auto! z-51!;
+}
+
+.ck-background-overlay {
+  @apply bg-black/75 backdrop-blur-sm!;
+}
+
+#ck-app div div div div {
+  @apply bg-transparent!;
+}
+
+/* Userback modal */
+#userback_button_container {
+  @apply pointer-events-auto! z-100!;
+}
+
+#userback_button_container[modal='true'][isopen='true'] {
+  @apply bg-black/75! backdrop-blur-sm!;
+}
+
+#userback_button_container[modal='true'][isopen='true']
+  .userback-controls[nextgen='1'] {
+  @apply shadow-none!;
+}

@@ -1,0 +1,31 @@
+'use client';
+
+import type { VariantProps } from 'class-variance-authority';
+import type { ComponentPropsWithoutRef, ComponentRef } from 'react';
+import { cn } from '@repo/ui/cn';
+import { cva } from 'class-variance-authority';
+import { Label as LabelPrimitive } from 'radix-ui';
+
+import * as React from 'react';
+
+const labelVariants = cva(
+  'text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70'
+);
+
+const Label = ({
+  ref,
+  className,
+  ...props
+}: ComponentPropsWithoutRef<typeof LabelPrimitive.Root> &
+  VariantProps<typeof labelVariants> & {
+    ref?: React.RefObject<ComponentRef<typeof LabelPrimitive.Root> | null>;
+  }) => (
+  <LabelPrimitive.Root
+    ref={ref}
+    className={cn(labelVariants(), className)}
+    {...props}
+  />
+);
+Label.displayName = LabelPrimitive.Root.displayName;
+
+export { Label };
